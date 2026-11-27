@@ -16,6 +16,7 @@ import ProductDetial from "../features/home/pages/ProductDetial";
 import OrderDetail from "../features/home/pages/OrderDetail";
 import AdminCustomer from "../features/adminhome/pages/AdminCustomer";
 import ChatBot from "../features/home/pages/ChatBot";
+import UserVerify from "../features/auth/pages/UserVerify";
 
 function AppRooute() {
   return (
@@ -25,6 +26,7 @@ function AppRooute() {
 
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
+      <Route path="/user-verify" element={<UserVerify />} />
 
 
       {/* ================= USER ================= */}

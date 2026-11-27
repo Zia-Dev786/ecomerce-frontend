@@ -2,7 +2,7 @@ import axios from "axios";
 
 
 const apiConfig=  axios.create({
-    baseURL:"https://ecomerce-backend-q1as.vercel.app/api",
+    baseURL:"http://localhost:3000/api",
     timeout:10000,
      headers: {
     // 'Content-Type': 'application/json',

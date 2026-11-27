@@ -52,8 +52,14 @@ function Login() {
           navigate('/adminhome')
 
         }else{
+          if(response.user.isVerify){
+            // home
+            navigate('/')
+          }else {
+            // verify otp 
+            navigate('/user-verify')
+          }
 
-          navigate('/')
         }
       }else{
         console.log(response.message)
